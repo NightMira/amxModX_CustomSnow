@@ -34,10 +34,10 @@
 #define PROJECT_BUILD_TIMESTAMP     __DATE__ " " __TIME__
 
 // Git Commit Information (will be updated by CI/CD)
-#define PROJECT_COMMIT_HASH         ""
-#define PROJECT_COMMIT_SHORT_HASH   ""
-#define PROJECT_COMMIT_AUTHOR       ""
-#define PROJECT_COMMIT_DATE         ""
+#define PROJECT_COMMIT_HASH "f39169695dff39737d92d51c0aaa5f96712110f0"
+#define PROJECT_COMMIT_SHORT_HASH "f391696"
+#define PROJECT_COMMIT_AUTHOR "MirGame"
+#define PROJECT_COMMIT_DATE "2025-12-21"
 
 /* ========================================================================== */
 /*                            COMPATIBILITY MACROS                            */

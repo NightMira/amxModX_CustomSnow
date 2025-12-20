@@ -5,7 +5,7 @@
 #include <fun>
 
 #define PLUGIN_NAME "Custom Snow"
-#define PLUGIN_VERSION "1.3"
+#define PLUGIN_VERSION "1.3.1"
 #define PLUGIN_AUTHOR "MirGame"
 
 #define TASK 100
@@ -26,7 +26,7 @@ public plugin_precache() {
 	register_plugin(PLUGIN_NAME, PLUGIN_VERSION, PLUGIN_AUTHOR);
 	register_menucmd(register_menuid(MAIN_MENU), (1<<0|1<<1|1<<2|1<<3|1<<9), "Handle_MainMenu");
 	register_menucmd(register_menuid(SETTINGS_MENU), (1<<0|1<<1|1<<2|1<<3|1<<4|1<<5|1<<6|1<<7|1<<8|1<<9), "Handle_SettingsMenu");
-	register_clcmd("snow_menu", "cmd_menu");
+	register_clcmd("snow_menu", "cmd_menu", ADMIN_RCON);
 
 	g_aSnow = ArrayCreate(eSnowData, 0);
 	LoadData();
